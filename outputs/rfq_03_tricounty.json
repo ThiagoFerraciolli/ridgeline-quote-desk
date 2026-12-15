@@ -1,0 +1,137 @@
+{
+  "rfq_id": "rfq_03_tricounty",
+  "customer_id": "C1010",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "NF-220418 | 3/4 brass ball valve FP | 15 | EA | ",
+      "quantity": 15.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL134741",
+      "match_method": "cross_reference",
+      "confidence": 0.94,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required"
+      ],
+      "note": "Original description: 3/4 brass ball valve FP | Supplier reference: NF-220418 | Original quantity: 15 | Original unit: EA | Specifications: 3/4 brass ball valve FP | Matching rationale: Catalog supplier cross-reference to RL134741 | Candidates: RL134741 (0.940; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 2,
+      "as_written": "NF-220420 | 1\" brass ball valve FP | 10 | EA | ",
+      "quantity": 10.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL179507",
+      "match_method": "cross_reference",
+      "confidence": 0.94,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required"
+      ],
+      "note": "Original description: 1\" brass ball valve FP | Supplier reference: NF-220420 | Original quantity: 10 | Original unit: EA | Specifications: 1\" brass ball valve FP | Matching rationale: Catalog supplier cross-reference to RL179507 | Candidates: RL179507 (0.940; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 3,
+      "as_written": " | same as above but 1/2\" | 10 | EA | same spec as line 2",
+      "quantity": 10.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL172063",
+      "match_method": "description",
+      "confidence": 0.89,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "mandatory_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: 1/2\" brass ball valve FP | Original quantity: 10 | Original unit: EA | Specifications: 1/2\" brass ball valve FP | Extraction notes: same spec as line 2; Relative source description: same as above but 1/2\" | Extraction issues: Relative specification resolved from previous line; human confirmation required | Matching rationale: Description token overlap 0.30; Matching specifications 2; Score = min(0.89, 0.25 + 0.30*overlap + 0.30*specifications + category credit 0.10 + unit credit 0.05) | Candidates: RL172063 (0.890; no candidate qualifications); RL127760 (0.790; no candidate qualifications); RL198994 (0.790; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 4,
+      "as_written": "NF-118203 | 2\" flange gasket 150# | 40 | EA | ",
+      "quantity": 40.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL118373",
+      "match_method": "cross_reference",
+      "confidence": 0.94,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required"
+      ],
+      "note": "Original description: 2\" flange gasket 150# | Supplier reference: NF-118203 | Original quantity: 40 | Original unit: EA | Specifications: 2\" flange gasket 150# | Matching rationale: Catalog supplier cross-reference to RL118373 | Candidates: RL118373 (0.940; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 5,
+      "as_written": "NF-118204 | 3\" flange gasket 150# | 40 | EA | 1/16 thk",
+      "quantity": 40.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL124050",
+      "match_method": "cross_reference",
+      "confidence": 0.84,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "mandatory_review",
+        "threshold_review",
+        "extraction_issue",
+        "qualified_candidate"
+      ],
+      "note": "Original description: 3\" flange gasket 150# | Supplier reference: NF-118204 | Original quantity: 40 | Original unit: EA | Specifications: 3\" flange gasket 150# | Extraction notes: 1/16 thk; Catalog cross-reference note: check thickness | Extraction issues: Qualified supplier reference requires review: Northfield Supply/NF-118204 | Matching rationale: Catalog supplier cross-reference to RL124050 | Candidates: RL124050 (0.840; Qualified mapping: check thickness) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 6,
+      "as_written": "NF-310077 | AW46 hyd oil 5 gal | 6 | PAIL | ",
+      "quantity": 6.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL107944",
+      "match_method": "cross_reference",
+      "confidence": 0.94,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "mandatory_review",
+        "catalog_unit_inferred",
+        "extraction_issue",
+        "qualified_candidate"
+      ],
+      "note": "Original description: AW46 hyd oil 5 gal | Supplier reference: NF-310077 | Original quantity: 6 | Original unit: PAIL | Customer PAIL corresponds to one catalog EA containing a pail; confirm conversion | Specifications: AW46 hyd oil 5 gal | Extraction issues: Unrecognized unit: PAIL | Matching rationale: Catalog supplier cross-reference to RL107944 | Candidates: RL107944 (0.940; Requested unit needs conversion: PAIL) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 7,
+      "as_written": "NF-505512 | 20x20x2 pleated filter MERV 8 | 4 | CS | cs of 12",
+      "quantity": 4.0,
+      "unit": "CS",
+      "ridgeline_part_number": "RL149009",
+      "match_method": "cross_reference",
+      "confidence": 0.94,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required"
+      ],
+      "note": "Original description: 20x20x2 pleated filter MERV 8 | Supplier reference: NF-505512 | Original quantity: 4 | Original unit: CS | Specifications: 20x20x2 pleated filter MERV 8 | Extraction notes: cs of 12 | Matching rationale: Catalog supplier cross-reference to RL149009 | Candidates: RL149009 (0.940; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 8,
+      "as_written": "NF-999120 | Chlorine residual test kit | 2 | EA | if available",
+      "quantity": 2.0,
+      "unit": "EA",
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "unmatched",
+        "mandatory_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: Chlorine residual test kit | Supplier reference: NF-999120 | Original quantity: 2 | Original unit: EA | Specifications: Chlorine residual test kit | Extraction notes: if available | Extraction issues: Unresolved supplier reference: Northfield Supply/NF-999120 | Matching rationale: No description candidate has sufficient compatible evidence; No authoritative cross-reference for Northfield Supply/NF-999120; description requires human confirmation | Human approval required before issuing a quote"
+    }
+  ],
+  "customer_name": "Tri-County Water District",
+  "non_item_rows": [
+    "Tri-County Water District - Request for Quotation",
+    "Bid # TCWD-26-117    Responses due 10/20/2026    Contact: R. Haines, (217) 555-0190",
+    "Deliver to Plant 2, 4100 County Rd 9. Dock closes 2pm."
+  ]
+}

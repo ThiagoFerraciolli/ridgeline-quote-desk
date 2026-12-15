@@ -1,0 +1,116 @@
+{
+  "rfq_id": "rfq_06_messy",
+  "customer_id": "C1008",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)",
+      "quantity": 300.0,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "unmatched",
+        "mandatory_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: bolts 3/8 x 1 1/2 gr5 | Original quantity: 300 | Specifications: bolts 3/8 x 1 1/2 gr5 | Extraction notes: Customer usually buys boxes; requested count unit is unstated | Extraction issues: Quantity unit needs confirmation; Unit not stated | Matching rationale: No description candidate has sufficient compatible evidence | Human approval required before issuing a quote"
+    },
+    {
+      "line": 2,
+      "as_written": "nitrile gloves L - a few boxes",
+      "quantity": null,
+      "unit": "BX",
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.8,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "ambiguous",
+        "mandatory_review",
+        "extraction_issue",
+        "qualified_candidate"
+      ],
+      "note": "Original description: nitrile gloves L | Original quantity: a few | Original unit: boxes | Specifications: nitrile gloves L | Extraction issues: Imprecise quantity; Missing or imprecise quantity | Matching rationale: Top description candidates are too close | Candidates: RL153354 (0.800; no candidate qualifications); RL131850 (0.740; Unit/packaging differs: requested BX, catalog PR) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 3,
+      "as_written": "NF-778812 x 4 (whatever you have thats equivalent)",
+      "quantity": 4.0,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "unmatched",
+        "mandatory_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: NF-778812 x  (whatever you have thats equivalent) | Supplier reference: NF-778812 | Original quantity: 4 | Specifications: NF-778812 x  (whatever you have thats equivalent) | Extraction issues: Equivalent item requested; specification requires review; Unit not stated; Unresolved supplier reference: Northfield Supply/NF-778812 | Matching rationale: No description candidate has sufficient compatible evidence; No authoritative cross-reference for Northfield Supply/NF-778812; description requires human confirmation | Human approval required before issuing a quote"
+    },
+    {
+      "line": 4,
+      "as_written": "6205 bearings sealed qty 24",
+      "quantity": 24.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL104165",
+      "match_method": "description",
+      "confidence": 0.68,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "mandatory_review",
+        "catalog_unit_inferred",
+        "threshold_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: 6205 bearings sealed | Original quantity: 24 | Quote unit EA inferred from selected catalog product; original unit was unstated | Specifications: 6205 bearings sealed | Extraction notes: Sealed is stated; seal material/configuration not further specified | Extraction issues: Unit not stated | Matching rationale: Description token overlap 0.10; Matching specifications 1; Score = min(0.89, 0.25 + 0.30*overlap + 0.30*specifications + category credit 0.10 + unit credit 0.00) | Candidates: RL104165 (0.680; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 5,
+      "as_written": "forklift tires 18x7-8 x4",
+      "quantity": 4.0,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "unmatched",
+        "mandatory_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: forklift tires 18x7-8 | Original quantity: 4 | Specifications: forklift tires 18x7-8 | Extraction issues: Unit not stated | Matching rationale: No description candidate has sufficient compatible evidence | Human approval required before issuing a quote"
+    },
+    {
+      "line": 6,
+      "as_written": "o-rings 214 buna",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "unmatched",
+        "mandatory_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: o-rings 214 buna | Specifications: o-rings 214 buna | Extraction issues: Missing or imprecise quantity; Unit not stated | Matching rationale: No description candidate has sufficient compatible evidence | Human approval required before issuing a quote"
+    }
+  ],
+  "customer_name": "Granite Peak Mining",
+  "non_item_rows": [
+    "From: dispatch@granitepeakmining.example",
+    "Date: Thu, 8 Oct 2026 05:51:47 -0600",
+    "Subject: need asap"
+  ]
+}

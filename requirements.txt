@@ -1,0 +1,4 @@
+pydantic>=2,<3
+openpyxl>=3,<4
+pypdf>=5,<7
+pytest>=8,<10

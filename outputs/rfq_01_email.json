@@ -1,0 +1,92 @@
+{
+  "rfq_id": "rfq_01_email",
+  "customer_id": "C1003",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "- 20 ea 6204-2RS bearings",
+      "quantity": 20.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL171482",
+      "match_method": "description",
+      "confidence": 0.89,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required"
+      ],
+      "note": "Original description: 6204-2RS bearings | Original quantity: 20 | Original unit: ea | Specifications: 6204-2RS bearings | Matching rationale: Description token overlap 0.10; Matching specifications 2; Score = min(0.89, 0.25 + 0.30*overlap + 0.30*specifications + category credit 0.10 + unit credit 0.05) | Candidates: RL171482 (0.890; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 2,
+      "as_written": "- 10 A42 v-belts",
+      "quantity": 10.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL112676",
+      "match_method": "description",
+      "confidence": 0.725,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "mandatory_review",
+        "catalog_unit_inferred",
+        "threshold_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: A42 v-belts | Original quantity: 10 | Quote unit EA inferred from selected catalog product; original unit was unstated | Specifications: A42 v-belts | Extraction issues: Unit not stated | Matching rationale: Description token overlap 0.25; Matching specifications 1; Score = min(0.89, 0.25 + 0.30*overlap + 0.30*specifications + category credit 0.10 + unit credit 0.00) | Candidates: RL112676 (0.725; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 3,
+      "as_written": "- RL159429 x 3",
+      "quantity": 3.0,
+      "unit": "BX",
+      "ridgeline_part_number": "RL159429",
+      "match_method": "ridgeline_part_number",
+      "confidence": 1.0,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "mandatory_review",
+        "catalog_unit_inferred",
+        "extraction_issue"
+      ],
+      "note": "Original description: RL159429 x | Supplier reference: RL159429 | Original quantity: 3 | Quote unit BX inferred from selected catalog product; original unit was unstated | Specifications: RL159429 x | Extraction issues: Unit not stated | Matching rationale: Exact product identifier | Candidates: RL159429 (1.000; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 4,
+      "as_written": "- 1/2-13 x 2\" grade 8 hex bolts, 2 boxes",
+      "quantity": 2.0,
+      "unit": "BX",
+      "ridgeline_part_number": "RL165435",
+      "match_method": "description",
+      "confidence": 0.89,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required"
+      ],
+      "note": "Original description: 1/2-13 x 2\" grade 8 hex bolts | Original quantity: 2 | Original unit: boxes | Specifications: 1/2-13 x 2\" grade 8 hex bolts | Matching rationale: Description token overlap 0.25; Matching specifications 3; Score = min(0.89, 0.25 + 0.30*overlap + 0.30*specifications + category credit 0.10 + unit credit 0.05) | Candidates: RL165435 (0.890; no candidate qualifications); RL111915 (0.786; no candidate qualifications); RL128746 (0.786; no candidate qualifications); RL156155 (0.786; no candidate qualifications); RL170644 (0.786; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 5,
+      "as_written": "- Same grease cartridges as last order, 2 cases",
+      "quantity": 2.0,
+      "unit": "CS",
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "unmatched",
+        "mandatory_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: Same grease cartridges as last order | Original quantity: 2 | Original unit: cases | Specifications: Same grease cartridges as last order | Extraction issues: Historical item description requires confirmation | Matching rationale: No description candidate has sufficient compatible evidence | Human approval required before issuing a quote"
+    }
+  ],
+  "customer_name": "Mesa Fabrication",
+  "non_item_rows": [
+    "From: Luis Ortega <lortega@mesafab.example>",
+    "Date: Mon, 5 Oct 2026 07:42:10 -0700",
+    "Subject: RFQ - bearings, belts, bolts"
+  ]
+}

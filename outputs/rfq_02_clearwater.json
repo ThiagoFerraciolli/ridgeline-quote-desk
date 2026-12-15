@@ -1,0 +1,103 @@
+{
+  "rfq_id": "rfq_02_clearwater",
+  "customer_id": "C1007",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "1        APX-BB-6206ZZ                Ball bearing 6206 ZZ shielded                                       12        EA",
+      "quantity": 12.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL178907",
+      "match_method": "cross_reference",
+      "confidence": 0.94,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required"
+      ],
+      "note": "Original description: Ball bearing 6206 ZZ shielded | Supplier reference: APX-BB-6206ZZ | Original quantity: 12 | Original unit: EA | Specifications: Ball bearing 6206 ZZ shielded | Matching rationale: Catalog supplier cross-reference to RL178907 | Candidates: RL178907 (0.940; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 2,
+      "as_written": "2        APX-VB-B55                   V-belt B55                                                          4         EA",
+      "quantity": 4.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL125203",
+      "match_method": "cross_reference",
+      "confidence": 0.94,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required"
+      ],
+      "note": "Original description: V-belt B55 | Supplier reference: APX-VB-B55 | Original quantity: 4 | Original unit: EA | Specifications: V-belt B55 | Matching rationale: Catalog supplier cross-reference to RL125203 | Candidates: RL125203 (0.940; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 3,
+      "as_written": "3        APX-HF-JIC08-90              JIC -08 x 1/2 NPT 90 elbow                                          25        EA",
+      "quantity": 25.0,
+      "unit": "EA",
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.94,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "unmatched",
+        "mandatory_review",
+        "extraction_issue",
+        "qualified_candidate"
+      ],
+      "note": "Original description: JIC -08 x 1/2 NPT 90 elbow | Supplier reference: APX-HF-JIC08-90 | Original quantity: 25 | Original unit: EA | Specifications: JIC -08 x 1/2 NPT 90 elbow | Extraction issues: Supplier reference targets a discontinued product: Apex Industrial/APX-HF-JIC08-90 | Matching rationale: Referenced product is discontinued; no automatic substitution | Candidates: RL150432 (0.940; Discontinued product; replacement reference RL120374 is not substituted) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 4,
+      "as_written": "4        APX-FL-HE10                  Hyd. return element 10 micron cellulose                             6         EA",
+      "quantity": 6.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL194646",
+      "match_method": "description",
+      "confidence": 0.89,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "mandatory_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: Hyd. return element 10 micron cellulose | Supplier reference: APX-FL-HE10 | Original quantity: 6 | Original unit: EA | Specifications: Hyd. return element 10 micron cellulose | Extraction issues: Unresolved supplier reference: Apex Industrial/APX-FL-HE10 | Matching rationale: Description token overlap 0.50; Matching specifications 2; Score = min(0.89, 0.25 + 0.30*overlap + 0.30*specifications + category credit 0.00 + unit credit 0.05); No authoritative cross-reference for Apex Industrial/APX-FL-HE10; description requires human confirmation | Candidates: RL194646 (0.890; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 5,
+      "as_written": "5        APX-GL-A4-L                  Cut resistant glove A4, Large                                       12        PR",
+      "quantity": 12.0,
+      "unit": "PR",
+      "ridgeline_part_number": "RL131850",
+      "match_method": "cross_reference",
+      "confidence": 0.94,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required"
+      ],
+      "note": "Original description: Cut resistant glove A4, Large | Supplier reference: APX-GL-A4-L | Original quantity: 12 | Original unit: PR | Specifications: Cut resistant glove A4, Large | Matching rationale: Catalog supplier cross-reference to RL131850 | Candidates: RL131850 (0.940; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 6,
+      "as_written": "6        APX-BV-SS100                 1\" ball valve, 316 SS, full port                                    3         EA",
+      "quantity": 3.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL185180",
+      "match_method": "cross_reference",
+      "confidence": 0.94,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required"
+      ],
+      "note": "Original description: 1\" ball valve, 316 SS, full port | Supplier reference: APX-BV-SS100 | Original quantity: 3 | Original unit: EA | Specifications: 1\" ball valve, 316 SS, full port | Matching rationale: Catalog supplier cross-reference to RL185180 | Candidates: RL185180 (0.940; no candidate qualifications) | Human approval required before issuing a quote"
+    }
+  ],
+  "customer_name": "Clearwater Bottling Co.",
+  "non_item_rows": [
+    "2210 Industrial Pkwy, Springfield, MO 65803",
+    "Ship to: Plant 1 receiving dock. Terms per contract. Buyer: Karen Ellis,",
+    "kellis@clearwaterbottling.example",
+    "Supplier: Apex Industrial"
+  ]
+}

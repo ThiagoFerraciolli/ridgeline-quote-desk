@@ -1,0 +1,155 @@
+{
+  "threshold": 0.85,
+  "extraction_accuracy": 0.95,
+  "match_precision": 1.0,
+  "match_recall": 0.764706,
+  "additional_metrics": {
+    "matching_f1": 0.866667,
+    "matching_coverage": 0.684211,
+    "review_rate": 1.0,
+    "mandatory_human_review_compliance": 1.0,
+    "all_output_human_approval_rate": 1.0,
+    "all_output_mandatory_review_compliance": 1.0,
+    "counts": {
+      "labeled_documents": 3,
+      "correct_customer_ids": 3,
+      "expected_lines": 19,
+      "observed_labeled_lines": 19,
+      "missing_lines": 0,
+      "unexpected_lines": 0,
+      "correct_text_fields": 19,
+      "correct_quantity_fields": 19,
+      "correct_unit_fields": 16,
+      "true_positives": 13,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "selected_labeled_lines": 13,
+      "reviewed_labeled_lines": 19,
+      "mandatory_labeled_lines": 3,
+      "mandatory_compliant_lines": 3,
+      "extraction_correct_fields": 57,
+      "extraction_denominator": 60,
+      "all_output_lines": 29,
+      "all_output_human_approval_lines": 29,
+      "all_output_mandatory_lines": 19
+    },
+    "threshold_comparison": [
+      {
+        "threshold": 0.7,
+        "matching_precision": 1.0,
+        "matching_recall": 0.764706,
+        "matching_f1": 0.866667,
+        "threshold_review_lines": 0,
+        "mandatory_review_lines": 10,
+        "triage_review_lines": 10,
+        "triage_review_rate": 0.526316,
+        "human_approval_rate": 1.0,
+        "untriaged_selected_lines": 9,
+        "incorrect_untriaged_matches": 0
+      },
+      {
+        "threshold": 0.8,
+        "matching_precision": 1.0,
+        "matching_recall": 0.764706,
+        "matching_f1": 0.866667,
+        "threshold_review_lines": 1,
+        "mandatory_review_lines": 10,
+        "triage_review_lines": 10,
+        "triage_review_rate": 0.526316,
+        "human_approval_rate": 1.0,
+        "untriaged_selected_lines": 9,
+        "incorrect_untriaged_matches": 0
+      },
+      {
+        "threshold": 0.85,
+        "matching_precision": 1.0,
+        "matching_recall": 0.764706,
+        "matching_f1": 0.866667,
+        "threshold_review_lines": 2,
+        "mandatory_review_lines": 10,
+        "triage_review_lines": 10,
+        "triage_review_rate": 0.526316,
+        "human_approval_rate": 1.0,
+        "untriaged_selected_lines": 9,
+        "incorrect_untriaged_matches": 0
+      },
+      {
+        "threshold": 0.9,
+        "matching_precision": 1.0,
+        "matching_recall": 0.764706,
+        "matching_f1": 0.866667,
+        "threshold_review_lines": 3,
+        "mandatory_review_lines": 10,
+        "triage_review_lines": 11,
+        "triage_review_rate": 0.578947,
+        "human_approval_rate": 1.0,
+        "untriaged_selected_lines": 8,
+        "incorrect_untriaged_matches": 0
+      },
+      {
+        "threshold": 0.95,
+        "matching_precision": 1.0,
+        "matching_recall": 0.764706,
+        "matching_f1": 0.866667,
+        "threshold_review_lines": 12,
+        "mandatory_review_lines": 10,
+        "triage_review_lines": 19,
+        "triage_review_rate": 1.0,
+        "human_approval_rate": 1.0,
+        "untriaged_selected_lines": 0,
+        "incorrect_untriaged_matches": 0
+      }
+    ],
+    "recommended_threshold": 0.85,
+    "recommendation_reason": "Highest tested threshold with the minimum observed triage workload and no incorrect untriaged selected matches. Threshold changes review triage, not matching decisions; every quote still needs human approval. Three labeled RFQs are too few to estimate future error rates.",
+    "classification": {
+      "true_positive": "Selected non-null product equals labeled non-null product",
+      "false_positive": "Selected product differs from label, or label is null; unexpected selected line also counts",
+      "false_negative": "Labeled product is non-null but missing, unmatched, or incorrectly matched",
+      "mandatory": "Labeled line has nonempty flags; compliant only when output needs_review is true and includes mandatory_review",
+      "threshold_review": "Selected confidence is strictly less than threshold; mandatory conditions remain active",
+      "text_evidence": "Normalized labeled as_written text appears in normalized output as_written text",
+      "unit": "Case-insensitive EA/BX/CS/PK/PR/FT/RL aliases normalize; unknown units remain distinct"
+    },
+    "formulas": {
+      "extraction_accuracy": "(correct customer IDs + correct text + quantity + normalized unit fields) / (labeled documents + 3*(labeled lines + unexpected lines))",
+      "precision": "TP/(TP+FP), or 0 if denominator is zero",
+      "recall": "TP/(TP+FN), or 0 if denominator is zero",
+      "f1": "2*precision*recall/(precision+recall), or 0 if denominator is zero",
+      "coverage": "selected products on labeled lines / labeled lines",
+      "review_rate": "labeled output lines with needs_review=true / observed labeled output lines",
+      "mandatory_compliance": "compliant labeled mandatory lines / labeled mandatory lines"
+    },
+    "documents": [
+      {
+        "rfq_id": "rfq_01_email",
+        "expected_lines": 5,
+        "observed_lines": 5,
+        "missing_lines": 0,
+        "unexpected_lines": 0,
+        "customer_id_correct": true
+      },
+      {
+        "rfq_id": "rfq_02_clearwater",
+        "expected_lines": 6,
+        "observed_lines": 6,
+        "missing_lines": 0,
+        "unexpected_lines": 0,
+        "customer_id_correct": true
+      },
+      {
+        "rfq_id": "rfq_03_tricounty",
+        "expected_lines": 8,
+        "observed_lines": 8,
+        "missing_lines": 0,
+        "unexpected_lines": 0,
+        "customer_id_correct": true
+      }
+    ],
+    "limitations": [
+      "Only files with labeled answer keys contribute to accuracy and matching metrics.",
+      "The other three RFQs contribute to all-output approval checks only.",
+      "Threshold comparisons reclassify saved confidences and do not rerun or alter the pipeline."
+    ]
+  }
+}

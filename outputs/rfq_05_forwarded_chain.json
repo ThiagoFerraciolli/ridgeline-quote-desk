@@ -1,0 +1,69 @@
+{
+  "rfq_id": "rfq_05_forwarded_chain",
+  "customer_id": "C1009",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "- 3 HP TEFC motor, 1800 rpm, 3 phase - qty 2",
+      "quantity": 2.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL110322",
+      "match_method": "description",
+      "confidence": 0.8,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "mandatory_review",
+        "catalog_unit_inferred",
+        "threshold_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: 5 HP TEFC motor, 1800 rpm, 3 phase | Original quantity: 2 | Quote unit EA inferred from selected catalog product; original unit was unstated | Specifications: 5 HP TEFC motor, 1800 rpm, 3 phase | Extraction notes: Forwarded correction: 5 HP replaces original 3 HP | Extraction issues: Unit not stated | Matching rationale: Description token overlap 0.50; Matching specifications 1; Score = min(0.89, 0.25 + 0.30*overlap + 0.30*specifications + category credit 0.10 + unit credit 0.00) | Candidates: RL110322 (0.800; no candidate qualifications) | Human approval required before issuing a quote"
+    },
+    {
+      "line": 2,
+      "as_written": "- 2\" flange gaskets 150# - qty 20",
+      "quantity": 40.0,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": 0.0,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "unmatched",
+        "mandatory_review",
+        "extraction_issue"
+      ],
+      "note": "Original description: 2\" flange gaskets 150# | Original quantity: 40 | Specifications: 2\" flange gaskets 150# | Extraction notes: Forwarded correction: 40 replaces original 20 | Extraction issues: Unit not stated | Matching rationale: No description candidate has sufficient compatible evidence | Human approval required before issuing a quote"
+    },
+    {
+      "line": 3,
+      "as_written": "- food grade grease cartridges - 3 cases",
+      "quantity": 3.0,
+      "unit": "CS",
+      "ridgeline_part_number": "RL184696",
+      "match_method": "description",
+      "confidence": 0.8,
+      "needs_review": true,
+      "flags": [
+        "human_approval_required",
+        "threshold_review"
+      ],
+      "note": "Original description: food grade grease cartridges | Original quantity: 3 | Original unit: cases | Specifications: food grade grease cartridges | Matching rationale: Description token overlap 0.33; Matching specifications 1; Score = min(0.89, 0.25 + 0.30*overlap + 0.30*specifications + category credit 0.10 + unit credit 0.05) | Candidates: RL184696 (0.800; no candidate qualifications) | Human approval required before issuing a quote"
+    }
+  ],
+  "customer_name": "Lakeshore Foods",
+  "non_item_rows": [
+    "From: Nina Patel <npatel@lakeshorefoods.example>",
+    "Date: Wed, 7 Oct 2026 10:15:33 -0400",
+    "Subject: FW: RE: motor + gaskets quote",
+    "From: Rick Dawson <rdawson@lakeshorefoods.example>",
+    "Date: Wed, 7 Oct 2026 09:58:02 -0400",
+    "Subject: RE: motor + gaskets quote",
+    "From: Nina Patel <npatel@lakeshorefoods.example>",
+    "Date: Tue, 6 Oct 2026 16:40:11 -0400",
+    "Subject: motor + gaskets quote",
+    "Latest forwarded instructions applied once; original lines retained in source_text"
+  ]
+}

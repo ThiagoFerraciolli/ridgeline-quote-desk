@@ -1,0 +1,26 @@
+{
+  "rfq_id": "rfq_04_handwritten",
+  "customer_id": null,
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "Handwritten image RFQ; item details not transcribed",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "stub",
+        "human_approval_required",
+        "mandatory_review"
+      ],
+      "note": "Handwritten RFQ requires human transcription and verification; no items guessed. Human approval required before issuing a quote."
+    }
+  ],
+  "customer_name": null,
+  "non_item_rows": [
+    "Handwritten RFQ requires human transcription and verification; no items guessed"
+  ]
+}
